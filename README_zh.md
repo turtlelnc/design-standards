@@ -1,6 +1,6 @@
 # Turtlelnc 开发及设计规范
 
-中文 | English
+中文 | [English](README.md)
 
 ## 前提
 
