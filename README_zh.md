@@ -1,5 +1,7 @@
 # Turtlelnc 开发及设计规范
 
+中文 | English
+
 ## 前提
 
 **针对于 README.md 和 to_agents.md ，如文档中出现歧义，以中文版 README_zh.md 和 to_agents_zh.md 为准。针对于 HIG 和 frontend-design ，如出现歧义，以英文版为准**
