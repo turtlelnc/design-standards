@@ -16,6 +16,30 @@ If you are an **AI Agent / coding assistant**, you **must read carefully** the *
 
 This repository applies to turtlelnc's specifications for Vibe Coding and AI development/design. It references Apple's *Human Interface Guidelines* (the English original PDF and HTML compiled by Claude Code) and Anthropic Skill: /frontend-design. Some content was completed with the assistance of AI Agents.
 
+### How to Use
+
+Before beginning your development tasks, send the following prompt to your coding assistant:
+
+If you have not yet cloned the repository, please first open a workspace—one not used for your actual development work (e.g., the C: drive)—and provide the following prompt to your AI agent:
+```markdown
+Please clone the repository from https://github.com/turtlelnc/design-standards.git
+```
+
+If you have already cloned the repository, return to your development workspace and send the following prompt:
+```markdown
+Before starting development, please carefully read all the files in the [insert the path to the cloned repository folder here, e.g., C:/design-standards] directory—starting with 'to_agents.md'—and ensure that all development work adheres to the requirements specified therein. Once you have reviewed the requirements, please provide a brief summary of the guidelines you must follow. You are required to comply with these specifications throughout every stage of the development process.
+```
+
+Example: Using Windows 11 with Claude Code as an example
+```markdown
+Before beginning formal development, please clone the repository https://github.com/turtlelnc/design-standards.git (to your C: drive). Carefully read all the files in this repository—starting with `to_agents.md`—and ensure that your development work adheres to the requirements specified therein. Once you have understood the requirements, please provide a brief summary of the guidelines you are expected to follow. You must comply with these requirements throughout every stage of the development process.
+
+Task:
+......
+```
+
+Once that is done, use the template below to assign tasks to your AI assistant.
+
 ### Prompt Templates
 
 The following are standard prompt templates:

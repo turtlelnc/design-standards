@@ -1,6 +1,6 @@
 # Turtlelnc 开发及设计规范
 
-中文 | English
+中文 | [English](README.md)
 
 ## 前提
 
@@ -14,7 +14,31 @@
 
 ## For Humans
 
-本仓库适用于 turtlelnc 在直觉式编程（Vibe Coding）和 AI 开发设计规范，本仓库调用了 Apple 的 《人机交互指南》（ 英文原文的由 claude code 整理的 PDF 和 Html ） 和 Anthorpic Skill: /fronted-design。部分内容由 AI Agents 辅助完成
+本仓库适用于 turtlelnc 在直觉式编程（Vibe Coding）和 AI 开发设计规范，用于约束 Agents 的开发行为，本仓库调用了 Apple 的 《人机交互指南》（ 英文原文的由 claude code 整理的 PDF 和 Html ） 和 Anthorpic Skill: /fronted-design。部分内容由 AI Agents 辅助完成。
+
+### 使用方法
+
+在开始你的开发任务前，将以下提示词发给你的编码助手：
+
+如果你还没有克隆仓库内容，请先打开一个不是你开发用的工作区但用于安装软件（例如C盘），然后将提示词给 Agents
+```markdown
+请你拉取该仓库的内容 https://github.com/turtlelnc/design-standards.git 
+```
+
+如果你已克隆，回到你的开发用工作区，然后发送下列提示词
+```markdown
+在正式开发开始前，请你仔细阅读 [这里填你刚刚克隆的仓库的文件夹的地址（例如C:/design-standards）] 文件夹中的所有文件（先读to_agents.md），并遵照其要求完成开发，了解完需求后，请简略地概括复述给我你需要遵守的要求，每阶段开发，你都要按要求进行。
+```
+
+示例：以 windows 11 with claude code 为例
+```markdown
+在正式开发开始前，请你先将 https://github.com/turtlelnc/design-standards.git 克隆下来（到C盘），并仔细阅读该仓库中中的所有文件（先读to_agents.md），并遵照其要求完成开发，了解完需求后，请简略地概括复述给我你需要遵守的要求，每阶段开发，你都要按要求进行。
+
+任务：
+......
+```
+
+完成以后，用下面的提示词模板，给AI助理任务。
 
 ### 提示词模板
 
