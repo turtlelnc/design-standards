@@ -1,5 +1,7 @@
 # Turtlelnc Development and Design Specifications
 
+English | [中文](README_zh.md)
+
 ## Prerequisites
 
 **In the event of any ambiguity in `README.md` or `to_agents.md`, the Chinese-language versions—`README_zh.md` and `to_agents_zh.md`—shall take precedence.In the event of any ambiguity regarding the HIG or frontend-design, the English version shall take precedence.**
